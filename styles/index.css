@@ -2289,7 +2289,7 @@ html.mouse-live .cards:has(.card:hover) .card.slidev-vclick-current:not(:hover) 
 }
 
 .slidev-layout .me-ring li {
-  --a: calc(var(--i) * 60deg - 60deg);
+  --a: calc(var(--i) * 360deg / 7 - 90deg);
   position: absolute;
   top: 50%;
   left: 50%;
@@ -2565,20 +2565,67 @@ html.mouse-live .cards:has(.card:hover) .card.slidev-vclick-current:not(:hover) 
   color: transparent;
 }
 
-.flow-loop {
-  position: absolute;
-  left: calc(100% * 5 / 12);
-  width: calc(100% / 3);
-  bottom: calc(100% - 0.4rem);
-  height: 3.2rem;
-  overflow: visible;
+
+
+.thanks-grid:has(.end-q) {
+  grid-template-columns: 1.1fr 1fr;
+  gap: 3rem;
+  align-items: center;
 }
 
-.flow-loop-label {
-  position: absolute;
-  left: calc(100% * 7 / 12);
-  bottom: calc(100% + 2.4rem);
-  translate: -50% 0;
-  font-size: 0.95rem;
-  color: #c9a0ff;
+.end-q {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.thanks-grid .end-q h1 {
+  margin: 0;
+  font-size: 3.4rem;
+  line-height: 1;
+}
+
+.end-q img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 330px;
+  object-fit: contain;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+}
+
+.end-t {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.slidev-layout .end-thanks {
+  margin: 0 0 1rem;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.end-t ul.rows > li {
+  font-size: 1rem;
+}
+
+.slidev-layout .end-t .thanks-qrs .thanks-qr .qr-svg,
+.slidev-layout .end-t .thanks-qrs .thanks-qr img.qr-img {
+  width: 7rem;
+  height: 7rem;
+  border-radius: 0.8rem;
+}
+
+.slidev-layout .end-t .thanks-qrs .thanks-qr {
+  width: 7rem;
+}
+
+.end-t .thanks-qrs .thanks-qr figcaption {
+  white-space: nowrap;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
 }
